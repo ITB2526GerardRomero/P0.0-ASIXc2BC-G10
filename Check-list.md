@@ -24,4 +24,4 @@ Aques arxiu ens serveix per poder verificarque tota la xarxa funciona com hauria
 
 ---
 
-[← Bibliografia](<Bibliografia.md>) -------------------------------------------------------------------------------------------------- [Prevenció de riscos laborals →](<Prevenció de Riscos Laborals.md>)
+[← Bibliografia](<Bibliografia.md>) ------------------------------------------------------------------------------------------------------------------ [Prevenció de riscos laborals →](<Prevenció de Riscos Laborals.md>)
