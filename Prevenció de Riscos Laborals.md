@@ -193,3 +193,7 @@ Per garantir la correcta aplicació de les mesures preventives es disposa dels s
 </tr>
 
 </table>
+
+---
+
+[← Check-list](<Check-list.md>) -------------------------------------------------------------------------------------------------------------------------------------------------------------- [README →](<README.md>)
