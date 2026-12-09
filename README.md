@@ -15,8 +15,10 @@ Fet per Gerard Romero i Miriam Marcó.
 
 [06 - Servidor FTP](<06 - Servidor FTP.md>)
 
+[Bibliografia](<Bibliografia.md>)
+
 [Check-list](<Check-list.md>)
 
 [Prevenció de riscos laborals](<Prevenció de Riscos Laborals.md>)
 
-[Bibliografia](<Bibliografia.md>)
+
