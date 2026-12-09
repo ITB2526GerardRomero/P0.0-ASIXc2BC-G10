@@ -47,12 +47,12 @@ Durant el desenvolupament i administració dels sistemes poden aparèixer difere
 </tr>
 
 <tr>
-<td>**RL-03**</td>
-<td>**Risc elèctric (contactes directes/indirectes)**</td>
+<td>RL-03</td>
+<td>Risc elèctric (contactes directes/indirectes)</td>
 <td>Connexió i desconnexió d'equips informàtics, regletes d'alimentació, carregadors i punts de xarxa a l'aula tècnica.</td>
 <td>Baixa</td>
 <td>Alta</td>
-<td>**Moderat**</td>
+<td>Moderat</td>
 </tr>
 
 <tr>
@@ -117,12 +117,12 @@ A més dels riscos laborals, la infraestructura desplegada pot presentar incidè
 </tr>
 
 <tr>
-<td>**RT-04**</td>
-<td>**Inconsistència a la base de dades escoles o error en la càrrega CSV**</td>
+<td>RT-04</td>
+<td>Inconsistència a la base de dades escoles o error en la càrrega CSV</td>
 <td>Corrupció de caràcters (utf8mb4), duplicació de registres o errors durant la importació dels 2.709 registres d'equipaments educatius de Barcelona.</td>
 <td>Mitjana</td>
 <td>Mitjà</td>
-<td>**Moderat**</td>
+<td>Moderat</td>
 </tr>
 
 <tr>
