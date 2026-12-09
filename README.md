@@ -17,4 +17,6 @@ Fet per Gerard Romero i Miriam Marcó.
 
 [Check-list](<Check-list.md>)
 
+[Prevenció de riscos laborals](<Prevenció de Riscos Laborals.md>)
+
 [Bibliografia](<Bibliografia.md>)
