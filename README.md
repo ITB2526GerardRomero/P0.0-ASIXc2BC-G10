@@ -9,7 +9,7 @@ Fet per Gerard Romero i Miriam Marcó.
 
 [03 - Router + DNS + DHCP](<03 - Router + DNS + DHCP.md>)
 
-[04 - Servidor Web + FTP](<04 - Servidor Web + FTP.md>)
+[04 - Servidor Web](<04 - Servidor Web.md>)
 
 [05 - Servidor de BBDD](<05 - Servidor de BBDD.md>)
 
