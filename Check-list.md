@@ -21,3 +21,7 @@ Aques arxiu ens serveix per poder verificarque tota la xarxa funciona com hauria
   - Comprovar des dels clients les IP per DHCP.
   - Comprovar la web del servidor web.
   - Comprovar connexió i funcionament a servidor FTP
+
+---
+
+[← Bibliografia](<Bibliografia.md>) -------------------------------------------------------------------------------------------------- [Prevenció de riscos laborals →](<Prevenció de Riscos Laborals.md>)
