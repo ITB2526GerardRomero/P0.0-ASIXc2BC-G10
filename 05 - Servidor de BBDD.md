@@ -60,4 +60,4 @@ I per últim, per verificar que s'han afegit de manera correcta les dades a la t
 
 ---
 
-[← 04 - Servidor Web](<04 - Servidor Web.md>) ---------------------------------------------------------------------------------------------- [06 - Client Windows i Linux →](<06 - Clients Windows i Linux.md>)
+  [← 04 - Servidor Web](<04 - Servidor Web.md>) ---------------------------------------------------------------------------------------------- [06 - Servidor FTP →](<06 - Servidor FTP.md>)
