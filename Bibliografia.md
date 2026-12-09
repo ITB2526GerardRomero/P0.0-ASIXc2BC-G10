@@ -11,4 +11,4 @@ https://www.tutorialesprogramacionya.com/markdownya/tema8.html
 
 ---
 
-[← 06 - Servidor FTP](<06 - Servidor FTP.md>) -------------------------------------------------------------------------------------------------- [Check-list →](<Check-list.md>)
+[← 06 - Servidor FTP](<06 - Servidor FTP.md>) ---------------------------------------------------------------------------------------------------------------------------------------------- [Check-list →](<Check-list.md>)
